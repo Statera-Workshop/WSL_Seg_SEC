@@ -1,0 +1,17 @@
+{
+ "name": "wsl_sec",
+ "group": "WSL_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, mIoU above the most-frequent-class reference",
+ "metric": "val mIoU (19 classes)",
+ "value": 0.0798,
+ "chance": 0.0182,
+ "first10_loss": 0.31929,
+ "last10_loss": 0.1236,
+ "gpu_h": 0.012,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-28 17:17",
+ "notes": "SEC (Kolesnikov & Lampert 2016): seeds = CAM > 0.6; the segmentation network is trained with the seeding loss + expansion loss (global weighted rank pooling of its prediction, d 0.996, BCE with the image labels). Workshop: constrain-to-boundary (dense CRF) omitted; pseudo masks: 0.851 of pixels labelled, mIoU on them 0.070; 5027 train / 2981 val frames, 1500 steps (first stage); seed 777"
+}
